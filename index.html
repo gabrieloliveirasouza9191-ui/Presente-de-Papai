@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Aniversário, Pai! ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="stars-container"></div>
+    <div id="particles-container"></div>
+    <div id="fireworks-container"></div>
+
+    <audio id="bg-music" src="music.mp3" loop></audio>
+
+    <button id="music-toggle" class="music-btn hidden">
+        <span id="music-icon">🎵</span>
+    </button>
+
+    <section id="gift-screen" class="screen">
+        <div class="gift-content">
+            <p class="gift-text">Pai, preparei um pequeno presente para você.</p>
+            <div id="gift-box" class="gift-box">
+                <div class="gift-lid"></div>
+                <div class="gift-ribbon-v"></div>
+                <div class="gift-ribbon-h"></div>
+                <div class="gift-bow"></div>
+            </div>
+            <button id="open-gift-btn" class="btn">🎁 Abrir presente</button>
+        </div>
+    </section>
+
+    <section id="main-screen" class="screen hidden opacity-0">
+        <div class="main-card">
+            <h1>Feliz Aniversário, Pai! ❤️</h1>
+            <p class="subtitle">Hoje celebramos a vida de um homem incrível, que sempre fez tudo pela nossa família.</p>
+            <button id="read-letter-btn" class="btn">💌 Ler minha homenagem</button>
+        </div>
+    </section>
+
+    <section id="letter-screen" class="screen hidden opacity-0">
+        <div class="glass-card">
+            
+            <div class="carousel-container">
+                <div class="carousel-slide active" style="background-image: url('foto1.jpg');"></div>
+                <div class="carousel-slide" style="background-image: url('foto2.jpg');"></div>
+                <div class="carousel-slide" style="background-image: url('foto3.jpg');"></div>
+                <div class="carousel-slide" style="background-image: url('foto4.jpg');"></div>
+                <div class="carousel-slide" style="background-image: url('foto5.jpg');"></div>
+                <div class="carousel-slide" style="background-image: url('foto6.jpg');"></div>
+            </div>
+
+            <div class="text-container">
+                <div id="typewriter-text" class="letter-text"></div>
+                <div id="final-message" class="hidden-message">
+                    <p class="hero-text">Obrigado por tudo, pai.</p>
+                    <p class="hero-subtext">Você sempre será meu maior herói. ❤️</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
